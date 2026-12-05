@@ -10,6 +10,33 @@ layout: default
 
 This document serves to record changes made between releases, newest version first.
 
+## v1.0.5
+
+- Bumped DexNav hidden mon probability to 25%
+- Rustboro's Gym Guide now details that Roxanne has a full team
+- Added Sea Spirit's Den, containing the legendary birds
+- Holes in Secret Bases are automatically boarded over for free past Silver Rank
+- Berry trees will never revert to empty soil, only to the sprouting stage
+- Adjusted trainer parties up to Route 114
+- Added a failsafe to re-gift the Eon Flute if it was somehow lost / missed
+- Make per-stat EV limit 252 instead of 255 (except for glitch pokemon)
+
+- Fixed bug where objects in Secret Bases could unload
+- Fixed bug where the Shiny Charm couldn't be acquired without catching Jirachi
+- Fixed Mach Bike not decelerating (instant deceleration is now unlocked with the Machro Bike)
+- Fixed shiny star palette being freed too early in some circumstances
+- Made Red Card, Eject Button, Eject Pack, etc no longer work in the Battle Arena
+- RTC's reported day-of-week is now trusted, hopefully fixing issues with days advancing too quickly
+- Fixed misaligned move tutor tables for the Mauville Old Guys
+- Fixed the following pokemon being left behind when leaving event islands via the ferry
+- Fixed issue where the only way to continue after capturing Deoxys was to watch the entire closing cutscene
+- Fixed the ferry service being unavailable for event islands before the Delta Episode was cleared
+- Fixed an elevation error where Mauville 1F counters could appear below the Bike
+- Fixed various collision / tile errors: Pokemon Center, Secret Base, Pokemon League, Frontier Exchange
+- Fixed bug where Match Call could accidentally call the Name Rater / Day-Care Man
+- Fixed a few typos
+- Fixed a stray pixel in the region map graphics
+
 ## v1.0.4
 
 - Added even more trainer class OW gfx, thanks to shikashipx
