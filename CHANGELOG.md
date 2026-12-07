@@ -10,6 +10,22 @@ layout: default
 
 This document serves to record changes made between releases, newest version first.
 
+## v1.0.6
+
+- Reworked parties up to and including Route 115
+- Hidden Power now always has 60 base power
+
+- Fixed Knock Off removing items through Substitute
+- Fixed tile and collision errors in Sea Spirit's Den, Route 117
+- Fixed Serious Mint's item description
+- Fixed issue where 10-character nicknames could be cut off in ability popups
+- Fixed learnseets for Pikachus, Raichus, Sableye & Shedinja
+- Fixed rematch gifts sometimes being blanked by item use in battle
+- Fixed legendary birds / beasts respawning after being caught
+- Fixed game crash with Mauville's Old Guy after visiting a Secret Base
+- Fixed an issue where Rayquaza sometimes wouldn't revert from Mega Evolving during the Delta Episode
+- Fixed an issue where the Mystic Ticket short code couldn't be redeemed before becoming Champion
+
 ## v1.0.5
 
 - Bumped DexNav hidden mon probability to 25%
