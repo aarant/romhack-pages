@@ -385,7 +385,7 @@ Subject to change!
 | ![](assets/images/items/altarianite.png) Altarianite            | Lilycove  (1) |  | Frontier Exchange |
 | ![](assets/images/items/ampharosite.png) Ampharosite            | New Mauville  (1) |  | Frontier Exchange |
 | ![](assets/images/items/banettite.png) Banettite              | Mt. Pyre  (1) |  | Frontier Exchange |
-| ![](assets/images/items/beedrillite.png) Beedrillite            |  |  | Frontier Exchange |
+| ![](assets/images/items/beedrillite.png) Beedrillite            | Abandoned Ship (1) |  | Frontier Exchange |
 | ![](assets/images/items/blastoisinite.png) Blastoisinite          |  |  | Frontier Exchange |
 | ![](assets/images/items/blazikenite.png) Blazikenite            | Route 120  (1) | Route 114 | Frontier Exchange |
 | ![](assets/images/items/cameruptite.png) Cameruptite            |  |  | Maxie (1), Frontier Exchange |
@@ -398,21 +398,21 @@ Subject to change!
 | ![](assets/images/items/gyaradosite.png) Gyaradosite            | Route 123 Go Fish Shop  (1) |  | Frontier Exchange |
 | ![](assets/images/items/heracronite.png) Heracronite            | Route 127  (1) |  | Frontier Exchange |
 | ![](assets/images/items/houndoominite.png) Houndoominite          | Mt. Chimney  (1) |  | Frontier Exchange |
-| ![](assets/images/items/kangaskhanite.png) Kangaskhanite          |  |  | Frontier Exchange |
+| ![](assets/images/items/kangaskhanite.png) Kangaskhanite          |  |  | Pacifidlog Town (1), Frontier Exchange |
 | ![](assets/images/items/latiasite.png) Latiasite              | Latias  (1) |  | Frontier Exchange |
 | ![](assets/images/items/latiosite.png) Latiosite              | Latios  (1) |  | Frontier Exchange |
 | ![](assets/images/items/manectite.png) Manectite              | Seaside Cycling Road  (1) |  | Frontier Exchange |
 | ![](assets/images/items/mawilite.png) Mawilite               | Verdanturf  (1) |  | Frontier Exchange |
 | ![](assets/images/items/medichamite.png) Medichamite            | Mt. Pyre 6F  (1) |  | Frontier Exchange |
 | ![](assets/images/items/metagrossite.png) Metagrossite           |  |  | Steven (Rematch) |
-| ![](assets/images/items/mewtwonite_x.png) Mewtwonite X           |  |  | Frontier Exchange |
-| ![](assets/images/items/mewtwonite_y.png) Mewtwonite Y           |  |  | Frontier Exchange |
+| ![](assets/images/items/mewtwonite_x.png) Mewtwonite X           |  |  | Mauville (1), Frontier Exchange |
+| ![](assets/images/items/mewtwonite_y.png) Mewtwonite Y           |  |  | Mauville (1), Frontier Exchange |
 | ![](assets/images/items/pidgeotite.png) Pidgeotite             |  |  | Frontier Exchange |
 | ![](assets/images/items/pinsirite.png) Pinsirite              | Route 124  (1) |  | Frontier Exchange |
 | ![](assets/images/items/sablenite.png) Sablenite              | Sootopolis  (1) |  | Frontier Exchange |
 | ![](assets/images/items/salamencite.png) Salamencite            |  |  | Meteor Falls (1), Frontier Exchange |
 | ![](assets/images/items/sceptilite.png) Sceptilite             | Route 120  (1) | Route 114 | Frontier Exchange |
-| ![](assets/images/items/scizorite.png) Scizorite              |  |  | Frontier Exchange |
+| ![](assets/images/items/scizorite.png) Scizorite              |  |  | Petalburg Woods (1), Frontier Exchange |
 | ![](assets/images/items/sharpedonite.png) Sharpedonite           |  |  | Archie (1), Frontier Exchange |
 | ![](assets/images/items/slowbronite.png) Slowbronite            |  |  | Frontier Exchange |
 | ![](assets/images/items/steelixite.png) Steelixite             |  |  | Jasmine (1), Frontier Exchange |

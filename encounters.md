@@ -669,12 +669,6 @@ layout: default
 {% include encounter_table_footer.liquid %}
 
 {% include encounter_table_header.liquid map="Altering Cave" %}
-{% include encounter_entry.liquid species="bulbasaur" species_name="bulbasaur" location="grass" level="25" rate="20" %}
-{% include encounter_entry.liquid species="charmander" species_name="charmander" location="grass" level="25" rate="20" %}
-{% include encounter_entry.liquid species="chikorita" species_name="chikorita" location="grass" level="25" rate="15" %}
-{% include encounter_entry.liquid species="cyndaquil" species_name="cyndaquil" location="grass" level="25" rate="15" %}
-{% include encounter_entry.liquid species="squirtle" species_name="squirtle" location="grass" level="25" rate="15" %}
-{% include encounter_entry.liquid species="totodile" species_name="totodile" location="grass" level="25" rate="15" %}
 {% include encounter_entry.liquid species="dunsparce" species_name="dunsparce" location="hidden" level="30" rate="60" %}
 {% include encounter_entry.liquid species="sudowoodo" species_name="sudowoodo" location="hidden" level="30" rate="30" %}
 {% include encounter_entry.liquid species="porygon" species_name="porygon" location="hidden" level="30" rate="10" %}
