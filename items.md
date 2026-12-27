@@ -48,7 +48,7 @@ Subject to change!
 | ![](assets/images/items/protector.png) Protector              |  | Magma Hideout, Hariyama | Frontier Exchange |
 | ![](assets/images/items/electirizer.png) Electirizer            |  | Frontier Exchange |  |
 | ![](assets/images/items/magmarizer.png) Magmarizer             |  | Frontier Exchange |  |
-| ![](assets/images/items/dubious_disc.png) Dubious Disc           |  | Frontier Exchange |  |
+| ![](assets/images/items/dubious_disc.png) Dubious Disc           |  | Frontier Exchange | Lanette's Miltank (1) |
 | ![](assets/images/items/reaper_cloth.png) Reaper Cloth           | Mossdeep City  (1) | Shuppet, Frontier Exchange |  |
 | ![](assets/images/items/ability_capsule.png) Ability Capsule        | Mauville (1) | Ritzy Retail Remedies  (Mauville), Trainer Hill  (Expert mode) | Frontier Exchange, Battle Palace, Wally (Rematch) |
 | ![](assets/images/items/ability_patch.png) Ability Patch          | Mauville (1) | Ritzy Retail Remedies  (Mauville) | Frontier Exchange, Battle Arena |
@@ -407,7 +407,7 @@ Subject to change!
 | ![](assets/images/items/metagrossite.png) Metagrossite           |  |  | Steven (Rematch) |
 | ![](assets/images/items/mewtwonite_x.png) Mewtwonite X           |  |  | Mauville (1), Frontier Exchange |
 | ![](assets/images/items/mewtwonite_y.png) Mewtwonite Y           |  |  | Mauville (1), Frontier Exchange |
-| ![](assets/images/items/pidgeotite.png) Pidgeotite             |  |  | Frontier Exchange |
+| ![](assets/images/items/pidgeotite.png) Pidgeotite             | Mr. Stone (1) |  | Frontier Exchange |
 | ![](assets/images/items/pinsirite.png) Pinsirite              | Route 124  (1) |  | Frontier Exchange |
 | ![](assets/images/items/sablenite.png) Sablenite              | Sootopolis  (1) |  | Frontier Exchange |
 | ![](assets/images/items/salamencite.png) Salamencite            |  |  | Meteor Falls (1), Frontier Exchange |

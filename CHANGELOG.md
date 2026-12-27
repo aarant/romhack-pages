@@ -10,6 +10,44 @@ layout: default
 
 This document serves to record changes made between releases, newest version first.
 
+## v1.0.7
+
+- Reworked remaining trainer parties, including bosses
+- Gave Iron Head & Psychic Fangs to Metang & Metagross
+- Placed Beedrillite, Pidgeotite Kangaskhanite, Mewtonite X Mewtwonite Y, Scizorite
+- Made other Mega Stones available at the Frontier Exchange
+- Mr. Rime, etc, no longer required for National Dex completion
+- Use the clean floor layout for Sky Pillar before Delta Episode cleared
+- Added the Unknown Dungeon, accessible by Soaring with Mew in the party
+- Added the Scheduling O-Power, to make Berries grow and more
+- Old Guys now give information about how many are left to hand out O-Powers
+- Adjusted # of Masuda method shiny rolls from 5 to 2
+- Updated region map and soaring map
+- Optimized Soaring graphics
+- Battling Secret Base Pals or owners now requires Bronze Rank
+- Speaking to Lisia while at the final checkpoint in the Miloticite quest now forces her and Wallace's participation in the next Master rank Contest
+- Set the remaining Hoenn starter as 'seen' by speaking to the bag in Birch's lab
+- Made the Frontier's Lvl 50 mode open to all
+- Added new in-game trades: Slakoth -> Makuhita, Pikachu -> Pinsir, Bellossom -> Galarian Corsola, Shuckle -> Miltank
+- In-gamde trades are now guaranteed at least one perfect IV, as in ORAS
+- Improved the legitimacy of wild generated Pokemon
+- Prepared Old Sea Map event
+
+- Fixed a duplicate move in a Battle Frontier pool set
+- Fixed Pinball RS' dex completion so it no longer requires E-Reader exclusives
+- Fixed the post-Contest artist cutscene being prevented by Lisia's cutscenes
+- Fixed Reflexology's masssage not setting the 'pampered' memory
+- Fixed collision errors: Mauville flat, Route 107
+- Fixed certain trainer object 'pop-in' with clone object support
+- Fixed Lax Mint's BP cost
+- Fixed interacting with Secret Base posters the first time they're placed
+- Fixed the AI using Pursuit while in semi-invulnerable states
+- Fixed issue where npc Surf blob visibility was not synced with the object's
+- Fixed taken Secret Base flag metatile not being marked as impassable
+- Fixed issue with scrolling through unseen forms in the Pokedex
+- Fixed drought weather persisting into Pokedex pages shown from DexNav
+- Fixed typos: DNA pokedex description, hidden power description
+
 ## v1.0.6
 
 - Reworked parties up to and including Route 115
